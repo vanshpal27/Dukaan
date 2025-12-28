@@ -1,0 +1,10 @@
+<div class="container flex justify-center items-center h-screens">
+  @if (user) {
+    <img [src] = "user.user.imageName" class="rounded-full" alt=""/>
+    <h1 class="text-3xl">Username : {{user.user.name}}</h1>
+    <h1 class="text-3xl">Email : {{user.user.email}}</h1>
+  }
+ @else{ <h1 class = "text-3xl font-bold">Welcome to Login with google</h1>
+<asl-google-signin-button type='standard' size='large' text="signin_with"></asl-google-signin-button>
+ }
+</div>
